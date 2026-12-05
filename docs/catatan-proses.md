@@ -179,17 +179,41 @@ void cariTugasLinearSearch(const Tugas daftarTugas[], int jumlahTugas) {
     }
 }
 
+void tampilkanStatistik(const Tugas daftarTugas[], int jumlahTugas) {
+    int i;
+    int jumlahKritis = 0;
+    int totalKesulitan = 0;
+
+    if (jumlahTugas == 0) {
+        printf("Belum ada data tugas untuk dihitung statistiknya.\n");
+        return;
+    }
+
+    for (i = 0; i < jumlahTugas; i++) {
+        if (strcmp(daftarTugas[i].status, "Kritis") == 0) {
+            jumlahKritis++;
+        }
+        totalKesulitan += daftarTugas[i].tingkatKesulitan;
+    }
+
+    printf("\n--- Rekap Statistik ---\n");
+    printf("Total tugas: %d\n", jumlahTugas);
+    printf("Tugas Kritis: %d\n", jumlahKritis);
+    printf("Rata-rata kesulitan: %.2f\n", (double)totalKesulitan / jumlahTugas);
+}
+
 int main(void) {
     Tugas daftarTugas[MAX_TUGAS];
     int jumlahTugas = muatDataContoh(daftarTugas, MAX_TUGAS);
     int pilihan;
 
     do {
-        printf("\n=== MANAJEMEN PRIORITAS TUGAS ===\n");
+        printf("\n=== SISTEM MANAJEMEN PRIORITAS TUGAS ===\n");
         printf("1. Tambah tugas\n");
         printf("2. Tampilkan semua tugas\n");
         printf("3. Urutkan prioritas\n");
         printf("4. Cari mata kuliah\n");
+        printf("5. Tampilkan rekap statistik\n");
         printf("0. Keluar\n");
         printf("Pilih menu: ");
 
@@ -213,6 +237,9 @@ int main(void) {
                 break;
             case 4:
                 cariTugasLinearSearch(daftarTugas, jumlahTugas);
+                break;
+            case 5:
+                tampilkanStatistik(daftarTugas, jumlahTugas);
                 break;
             case 0:
                 printf("Keluar dari program.\n");
