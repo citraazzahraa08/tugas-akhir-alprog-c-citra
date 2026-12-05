@@ -19,7 +19,7 @@ typedef struct {
     char status[MAX_STATUS];
 } Tugas;
 
-void buangSisaBaris(void) {
+void buangSisaInput(void) {
     int c;
     while ((c = getchar()) != '\n' && c != EOF) {
     }
@@ -49,37 +49,37 @@ void hitungSkorDanStatus(Tugas *tugas) {
     }
 }
 
-int muatDataAwal(Tugas daftarTugas[], int kapasitas) {
+int muatDataContoh(Tugas daftarTugas[], int kapasitas) {
     int jumlahAwal = 0;
     if (kapasitas >= 5) {
-        strcpy(daftarTugas[0].namaTugas, "Laporan Praktikum");
-        strcpy(daftarTugas[0].mataKuliah, "Basis Data");
+        strcpy(daftarTugas[0].namaTugas, "Laporan Praktikum Jaringan");
+        strcpy(daftarTugas[0].mataKuliah, "Jaringan Komputer");
         daftarTugas[0].sisaHari = 2;
         daftarTugas[0].tingkatKesulitan = 4;
         hitungSkorDanStatus(&daftarTugas[0]);
 
-        strcpy(daftarTugas[1].namaTugas, "Ringkasan Materi");
-        strcpy(daftarTugas[1].mataKuliah, "Struktur Data");
-        daftarTugas[1].sisaHari = 6;
-        daftarTugas[1].tingkatKesulitan = 2;
+        strcpy(daftarTugas[1].namaTugas, "Praktikum Basis Data");
+        strcpy(daftarTugas[1].mataKuliah, "Basis Data");
+        daftarTugas[1].sisaHari = 2;
+        daftarTugas[1].tingkatKesulitan = 4;
         hitungSkorDanStatus(&daftarTugas[1]);
 
-        strcpy(daftarTugas[2].namaTugas, "Tugas Besar");
-        strcpy(daftarTugas[2].mataKuliah, "Algoritma dan Pemrograman");
-        daftarTugas[2].sisaHari = 1;
+        strcpy(daftarTugas[2].namaTugas, "Tugas Pendahuluan Modul 4");
+        strcpy(daftarTugas[2].mataKuliah, "Sistem Operasi");
+        daftarTugas[2].sisaHari = 2;
         daftarTugas[2].tingkatKesulitan = 5;
         hitungSkorDanStatus(&daftarTugas[2]);
 
-        strcpy(daftarTugas[3].namaTugas, "Latihan Soal");
-        strcpy(daftarTugas[3].mataKuliah, "Matematika Diskrit");
-        daftarTugas[3].sisaHari = 5;
+        strcpy(daftarTugas[3].namaTugas, "Review Jurnal Metodologi");
+        strcpy(daftarTugas[3].mataKuliah, "Metodologi Penelitian");
+        daftarTugas[3].sisaHari = 9;
         daftarTugas[3].tingkatKesulitan = 3;
         hitungSkorDanStatus(&daftarTugas[3]);
 
-        strcpy(daftarTugas[4].namaTugas, "Presentasi Kelompok");
-        strcpy(daftarTugas[4].mataKuliah, "Rekayasa Perangkat Lunak");
-        daftarTugas[4].sisaHari = 3;
-        daftarTugas[4].tingkatKesulitan = 4;
+        strcpy(daftarTugas[4].namaTugas, "Ringkasan Bab Normalisasi");
+        strcpy(daftarTugas[4].mataKuliah, "Basis Data");
+        daftarTugas[4].sisaHari = 6;
+        daftarTugas[4].tingkatKesulitan = 2;
         hitungSkorDanStatus(&daftarTugas[4]);
 
         jumlahAwal = 5;
@@ -128,7 +128,7 @@ void tambahTugas(Tugas daftarTugas[], int *jumlahTugas, int kapasitas) {
 
     printf("Tingkat kesulitan (1-5): ");
     scanf("%d", &tugasBaru.tingkatKesulitan);
-    buangSisaBaris();
+    buangSisaInput();
 
     hitungSkorDanStatus(&tugasBaru);
     daftarTugas[*jumlahTugas] = tugasBaru;
@@ -180,7 +180,7 @@ void cariTugasLinearSearch(const Tugas daftarTugas[], int jumlahTugas) {
 
 int main(void) {
     Tugas daftarTugas[MAX_TUGAS];
-    int jumlahTugas = muatDataAwal(daftarTugas, MAX_TUGAS);
+    int jumlahTugas = muatDataContoh(daftarTugas, MAX_TUGAS);
     int pilihan;
 
     do {
@@ -194,11 +194,11 @@ int main(void) {
 
         if (scanf("%d", &pilihan) != 1) {
             printf("Input harus angka.\n");
-            buangSisaBaris();
+            buangSisaInput();
             pilihan = -1;
             continue;
         }
-        buangSisaBaris();
+        buangSisaInput();
 
         switch (pilihan) {
             case 1:
