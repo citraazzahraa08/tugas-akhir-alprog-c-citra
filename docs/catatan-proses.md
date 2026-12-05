@@ -54,20 +54,20 @@ int muatDataContoh(Tugas daftarTugas[], int kapasitas) {
     if (kapasitas >= 5) {
         strcpy(daftarTugas[0].namaTugas, "Laporan Praktikum Jaringan");
         strcpy(daftarTugas[0].mataKuliah, "Jaringan Komputer");
-        daftarTugas[0].sisaHari = 2;
+        daftarTugas[0].sisaHari = 1;
         daftarTugas[0].tingkatKesulitan = 4;
         hitungSkorDanStatus(&daftarTugas[0]);
 
-        strcpy(daftarTugas[1].namaTugas, "Praktikum Basis Data");
+        strcpy(daftarTugas[1].namaTugas, "Ringkasan Bab Normalisasi");
         strcpy(daftarTugas[1].mataKuliah, "Basis Data");
-        daftarTugas[1].sisaHari = 2;
-        daftarTugas[1].tingkatKesulitan = 4;
+        daftarTugas[1].sisaHari = 6;
+        daftarTugas[1].tingkatKesulitan = 2;
         hitungSkorDanStatus(&daftarTugas[1]);
 
-        strcpy(daftarTugas[2].namaTugas, "Tugas Pendahuluan Modul 4");
-        strcpy(daftarTugas[2].mataKuliah, "Sistem Operasi");
-        daftarTugas[2].sisaHari = 2;
-        daftarTugas[2].tingkatKesulitan = 5;
+        strcpy(daftarTugas[2].namaTugas, "Latihan Pointer dan Struct");
+        strcpy(daftarTugas[2].mataKuliah, "Algoritma Pemrograman");
+        daftarTugas[2].sisaHari = 3;
+        daftarTugas[2].tingkatKesulitan = 4;
         hitungSkorDanStatus(&daftarTugas[2]);
 
         strcpy(daftarTugas[3].namaTugas, "Review Jurnal Metodologi");
@@ -76,10 +76,10 @@ int muatDataContoh(Tugas daftarTugas[], int kapasitas) {
         daftarTugas[3].tingkatKesulitan = 3;
         hitungSkorDanStatus(&daftarTugas[3]);
 
-        strcpy(daftarTugas[4].namaTugas, "Ringkasan Bab Normalisasi");
-        strcpy(daftarTugas[4].mataKuliah, "Basis Data");
-        daftarTugas[4].sisaHari = 6;
-        daftarTugas[4].tingkatKesulitan = 2;
+        strcpy(daftarTugas[4].namaTugas, "Tugas Pendahuluan Modul 4");
+        strcpy(daftarTugas[4].mataKuliah, "Sistem Operasi");
+        daftarTugas[4].sisaHari = 2;
+        daftarTugas[4].tingkatKesulitan = 5;
         hitungSkorDanStatus(&daftarTugas[4]);
 
         jumlahAwal = 5;
@@ -162,6 +162,7 @@ void cariTugasLinearSearch(const Tugas daftarTugas[], int jumlahTugas) {
     fgets(kataKunci, MAX_TEKS, stdin);
     kataKunci[strcspn(kataKunci, "\n")] = '\0';
 
+    /* Kendala versi non-final: strstr() langsung bersifat peka huruf besar/kecil */
     for (i = 0; i < jumlahTugas; i++) {
         if (strstr(daftarTugas[i].mataKuliah, kataKunci) != NULL) {
             printf("- %s (%s) | Skor: %d | Status: %s\n",
