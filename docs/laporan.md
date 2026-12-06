@@ -38,7 +38,7 @@ Terakhir, memilih menu 0 akan menampilkan "keluar dari program" lalu mengakhiri 
 ### Rancangan Data
 Struktur Tugas merepresentasikan satu entitas tugas beserta atribut tenggat, tingkat kesulitan, skor prioritas, dan status urgensi, yang dikumpulkan dalam array Tugas daftarTugas[MAX_TUGAS]
 
-c
+```c
 #define MAX_TUGAS 25
 #define MAX_TEKS 80
 #define MAX_STATUS 16
@@ -51,7 +51,7 @@ typedef struct {
     int skorPrioritas;    /* Dihitung otomatis */
     char status[MAX_STATUS]; /* Kritis, Segera, Aman */
 } Tugas;
-
+```
 
 ### Pembagian Fungsi
 
