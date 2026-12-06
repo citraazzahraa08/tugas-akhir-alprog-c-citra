@@ -1,0 +1,18 @@
+# Penggunaan AI
+
+## 1. Pernyataan Penggunaan AI
+Saya menggunakan AI dalam tugas ini. Bantuan yang saya peroleh adalah penjelasan konsep array, sorting, dan searching serta masukan terhadap kode yang saya buat terutama mengenai cara mengatasi sisa karakter newline dan format input yang tidak murni serta perbaikan pencarian mata kuliah yang sebelumnya masih sensitif terhadap huruf besar/kecil; bagian yang terpengaruh adalah penanganan input, fitur pencarian mata kuliah, serta perapian kode; kontribusi saya adalah menentukan masalah dan alur program, merancang struktur data serta fungsi utama, menulis dan menyesuaikan kode program, menjalankan pengujian langsung dan memastikan seluruh bagian kode dipahami; dan cara saya memeriksa hasilnya adalah dengan mengompilasi program di terminal, menguji langsung berbagai skenario input dan pencarian termasuk variasi huruf besar/kecil, serta memastikan hasil program sesuai dengan yang diharapkan. 
+
+## 2. Tiga Interaksi Paling Berpengaruh Dalam Penggunaan AI
+| No. | Pertanyaan / Perintah (*Prompt*) | Ringkasan Keluaran | Bagian yang Diterima / Diubah / Ditolak | Cara Memeriksa Hasil |
+| :-: | :--- | :--- | :--- | :--- |
+| 1 | Meminta masukan mengenai cara mengatasi sisa karakter *newline* dan input angka yang tidak murni atau bercampur karakter lain pada program C. | Penjelasan sisa `\n` di *buffer* masukan serta contoh pembacaan baris (`fgets`) dan validasi angka (`sscanf`) yang membuang sisa karakter sampai *newline* atau `EOF`. | Diterima konsep pembersihan *buffer* dan pembacaan aman, lalu diubah/disesuaikan nama fungsi, pesan, dan batas validasi (`sisaHari >= 0`, kesulitan `1–5`) dengan kode sendiri. | Mengompilasi ulang di terminal dan menguji langsung input angka valid, input tidak valid/campuran huruf, serta nilai di luar rentang. |
+| 2 | Menanyakan penyebab pencarian nama mata kuliah gagal saat huruf besar/kecilnya berbeda serta meminta cara mencocokkan variasi kapitalisasi. | Penjelasan bahwa pencocokan string langsung peka huruf besar/kecil, disertai gagasan menormalkan kata kunci dan nama mata kuliah ke huruf kecil sebelum dicek. | Diterima pendekatan normalisasi huruf kecil (`ubahKeHurufKecil`) sebelum pencocokan, lalu diadaptasi ke fungsi pencarian mata kuliah pada program saya. | Menjalankan pencarian di terminal dengan huruf kecil, huruf kapital semua (`BASIS DATA`), dan kata kunci tidak ada, lalu mencocokkan hasilnya. |
+| 3 | Meminta penjelasan konsep *array*, *sorting*, dan *searching* serta bantuan mengecek konsistensi penamaan fungsi dan sintaks pada kode. | Penjelasan singkat pengelolaan *array of struct*, *Bubble Sort*, dan *Linear Search*, serta temuan nama fungsi yang belum seragam dan sintaks yang keliru. | Diterima perbaikan sintaks dan penyeragaman nama fungsi, namun detail struktur data, alur fitur disesuaikan sendiri. | Mengompilasi program tanpa *error* di terminal serta menjalankan pengujian. |
+
+## 3. Sumber Referensi Lain
+- *Fungsi di C:* Petani Kode — Belajar Bahasa C: Fungsi (https://www.petanikode.com/c-fungsi/)
+- *Tipe Data Struct di C:* Petani Kode — Belajar Bahasa C: Struct (https://www.petanikode.com/c-struct/)
+- *Deklarasi Function Prototype:* Video tutorial Function Prototype (https://www.youtube.com/watch?v=vc9A6HdrTz4&t=2s)
+- *Do While Loop di C:* Coddy — Do While Loop (https://coddy.tech/docs/id/c/do-while-loop)
+- *Array di C:* Petani Kode — Belajar Bahasa C: Array (https://www.petanikode.com/c-array/)
