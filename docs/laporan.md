@@ -1,4 +1,4 @@
-# Laporan — Sistem Manajemen Prioritas Tugas
+# Laporan — Sistem Manajemen Prioritas Tugas & Tenggat Waktu Mahasiswa
 
 ## 1. Analisis Masalah, Bukti Empathize, Solusi, dan Batasan
 
