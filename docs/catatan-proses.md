@@ -255,7 +255,7 @@ int main(void) {
 ```
 
 ## 2. Satu Kendala yang Dialami 
-ketika ingin mencari tugas di suatu data mata kuliah yang telah di input misalnya data tersimpan sebagai "Basis Data" lalu pengguna mengetik "basis" atau "BASIS", kecocokannya bisa gagal karena perbedaan kapitalisasi.
+kendala yang dialami yaitu masih terdapat sisa karakter newline di buffer input dan ketika ingin mencari tugas di suatu data mata kuliah yang telah di input misalnya data tersimpan sebagai "Basis Data" lalu pengguna mengetik "basis" atau "BASIS", kecocokannya bisa gagal karena perbedaan kapitalisasi.
 
 ## 3. Upaya Perbaikan
-Menambahkan fungsi `ubahKeHurufKecil()` untuk mengubah salinan teks nama mata kuliah yang diketik pengguna menjadi huruf kecil semua. Setelah keduanya sama-sama berbentuk huruf kecil, barulah keduanya dicek menggunakan `strstr()`. Dengan cara ini, pengguna bebas mengetik pakai huruf besar, huruf kecil, atau campuran tanpa takut salah pencocokan.
+Untuk upaya perbaikan yang saya lakukan adalah menambahkan fungsi baru pembersih sisa buffer dan menambahkan fungsi `ubahKeHurufKecil()` untuk mengubah salinan teks nama mata kuliah yang diketik pengguna menjadi huruf kecil semua. Setelah keduanya sama-sama berbentuk huruf kecil, barulah keduanya dicek menggunakan `strstr()`. Dengan cara ini, pengguna bebas mengetik pakai huruf besar, huruf kecil, atau campuran tanpa takut salah pencocokan.
