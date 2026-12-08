@@ -113,3 +113,16 @@ Masukkan nama/kata kunci mata kuliah: BASIS DATA
 
 ## Link Vidio 
 link youtube: https://youtu.be/YELJbZa-_Q4?feature=shared
+
+## Keterbatasan Program
+- **Penyimpanan data bersifat sementara (in-memory):** Data tugas hanya tersimpan di dalam array selama program berjalan dan tidak disimpan ke berkas eksternal seperti txt atau csv maupun basis data, sehingga data baru atau hasil pengurutan akan hilang saat program ditutup.
+- **Antarmuka berbasis teks saja:** Program berjalan di terminal tanpa antarmuka grafis (GUI), aplikasi mobile, maupun integrasi notifikasi atau kalender otomatis.
+- **Belum ada fitur ubah, hapus, atau tandai selesai:** Pengguna hanya dapat menambah tugas, melihat daftar, mengurutkan berdasarkan prioritas, mencari berdasarkan mata kuliah, dan melihat statistik, belum ada fitur mengedit data, menghapus tugas, atau menandai tugas yang sudah selesai.
+- **Aturan perhitungan skor, status, dan sisa hari masih statis/sederhana:** sisaHari diinputkan manual oleh pengguna (bukan dihitung otomatis dari selisih tanggal kalender). 
+
+## Sumber Pustaka
+- *Fungsi di C:* Petani Kode — Belajar Bahasa C: Fungsi (https://www.petanikode.com/c-fungsi/)
+- *Tipe Data Struct di C:* Petani Kode — Belajar Bahasa C: Struct (https://www.petanikode.com/c-struct/)
+- *Deklarasi Function Prototype:* Video tutorial Function Prototype (https://www.youtube.com/watch?v=vc9A6HdrTz4&t=2s)
+- *Do While Loop di C:* Coddy — Do While Loop (https://coddy.tech/docs/id/c/do-while-loop)
+- *Array di C:* Petani Kode — Belajar Bahasa C: Array (https://www.petanikode.com/c-array/)
