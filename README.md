@@ -110,3 +110,6 @@ Masukkan nama/kata kunci mata kuliah: BASIS DATA
 === HASIL PENCARIAN MATA KULIAH: "BASIS DATA" ===
  1. Ringkasan Bab Normalisasi    | Basis Data            | Sisa:  6 hr | Sulit: 2/5 | Skor:  40 | Status: Aman
 ```
+
+## Link Vidio 
+link youtube: https://youtu.be/YELJbZa-_Q4?feature=shared
